@@ -15,6 +15,14 @@
 -------------------------------------------------------------------------------
 CobysLinkepedia.Data.Changelog = {
   {
+    version = "2.1.1",
+    title = "Patch 12.1.7",
+    date = "2026-12-31",
+    changed = {
+      "Updated for patch 12.1.7",
+    },
+  },
+  {
     version = "2.1.0",
     title = "WoW Forever",
     date = "2026-11-12",

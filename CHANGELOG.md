@@ -4,6 +4,12 @@ All notable changes to Coby's Linkepedia are documented here. Format follows [Ke
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-12-31
+
+### Changed
+
+- Updated for World of Warcraft patch 12.1.7.
+
 ## [2.1.0] - 2026-11-12
 
 ### Added
@@ -167,7 +173,8 @@ Coby's Linkepedia 2.0 is a complete rewrite of Linkepedia (last released as 1.5.
 - If the saved item database is damaged, it is cleared at login and a dialog offers to rebuild it. Favorites, history and settings are kept.
 - English game clients are supported: capitalisation is ignored for the letters A to Z, and a quoted search such as `"ring"` matches whole words.
 
-[Unreleased]: https://github.com/HackyThings/CobySuite-Linkepedia/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/HackyThings/CobySuite-Linkepedia/compare/v2.1.1...HEAD
+[2.1.1]: https://github.com/HackyThings/CobySuite-Linkepedia/releases/tag/v2.1.1
 [2.1.0]: https://github.com/HackyThings/CobySuite-Linkepedia/releases/tag/v2.1.0
 [2.0.7]: https://github.com/HackyThings/CobySuite-Linkepedia/releases/tag/v2.0.7
 [2.0.6]: https://github.com/HackyThings/CobySuite-Linkepedia/releases/tag/v2.0.6
